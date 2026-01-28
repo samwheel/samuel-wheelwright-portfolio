@@ -1,0 +1,19 @@
+@use "mixins";
+
+.about-page {
+    @include mixins.grid-container(2, 1fr, 0);
+    height: calc(100vh - 84px);
+
+    .image-of-me {
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .about-content {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        padding: 4em;
+    }
+}

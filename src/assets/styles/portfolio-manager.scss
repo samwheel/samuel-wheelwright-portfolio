@@ -1,0 +1,14 @@
+@use "variables";
+
+.portfolio-manager {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+
+    .portfolio-form {
+        background-color: variables.$off-white;
+    }
+
+    .portfolio-sidebar {
+        background-color: variables.$charcoal;
+    }
+}

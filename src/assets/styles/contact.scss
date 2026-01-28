@@ -1,0 +1,20 @@
+@use "mixins";
+
+.contact-page {
+    @include mixins.grid-container(2);
+    height: calc(100vh - 84px);
+
+    .contact-image {
+        background-image: url("../images/auth/login.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .contact-information {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        padding: 4em;
+    }
+}

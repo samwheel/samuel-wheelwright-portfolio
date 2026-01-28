@@ -1,0 +1,15 @@
+@use "mixins";
+@use "variables";
+
+.portfolio-container {
+    @include mixins.grid-container(1, 1fr, 0);
+
+    .filter-buttons {
+        display: flex;
+        justify-content: center;
+
+        button {
+            width: 100%;
+        }
+    }
+}

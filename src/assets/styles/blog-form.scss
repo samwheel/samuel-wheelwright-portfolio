@@ -1,0 +1,23 @@
+@use "mixins";
+
+.blog-form {
+    @include mixins.grid-container();
+    padding: 24px;
+
+    @include mixins.input-element();
+    input[type=text] {
+        margin-bottom: 0px;
+    }
+
+    .text-inputs {
+        @include mixins.grid-container(auto-fit, minmax(200px, 1fr));
+    }
+
+    .content-wrapper {
+        @include mixins.grid-container();
+    }
+
+    .dropzone {
+        @include mixins.file-drop-zone();
+    }
+}

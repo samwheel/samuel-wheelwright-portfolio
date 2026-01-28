@@ -1,0 +1,64 @@
+@use "variables";
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web');
+
+textarea {
+    font-family: 'Titillium Web', sans-serif;
+    border: 1px solid variables.$teal;
+    background-color: transparent;
+    font-size: 1rem;
+    height: 100px;
+    outline: none;
+    padding: 10px;
+}
+
+.select-element {
+    border: 1px solid #ccc;
+    font-size: .8rem;
+    width: 100%;
+    border-radius: 3px;
+    overflow: hidden;
+    background-color: transparent;
+    outline: none;
+}
+
+.rich-text-editor {
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+
+    .wysiwyg-buttons {
+        display: flex;
+        flex-direction: column;
+
+        .style-buttons {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .block-buttons {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        
+        button {
+            color: variables.$light-grey;
+            background-color: transparent;
+        }
+        .active {
+            color: variables.$dark-grey;
+            font-weight: bold;
+        }
+    }
+
+    .DraftEditor-root {
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        height: 100%;
+        min-height: 200px;
+        padding: 12px;
+    }
+
+    .public-DraftEditor-content {
+        min-height: 250px;
+    }
+}
