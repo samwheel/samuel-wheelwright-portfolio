@@ -30,7 +30,7 @@ export default function BlogModal(props: {
             onRequestClose={props.closeFunction} 
             style={customStyles}
         >
-            <BlogForm submitSuccess={props.handleNewBlogSubmit} />
+            <BlogForm submitSuccess={props.handleNewBlogSubmit} editMode={false} />
         </Modal>
     )
 }
